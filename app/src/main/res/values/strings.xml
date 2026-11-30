@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GS Launcher</string>
+    <string name="home_service_label">GS Launcher (botão Home)</string>
+    <string name="home_service_desc">Faz o botão Home do controle abrir o GS Launcher. Não lê nem guarda nada da tela.</string>
+</resources>
